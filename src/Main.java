@@ -181,6 +181,7 @@ public class Main {
     }
   }
 
+
   private static void calculateCGPA() {
     int grandTotalCredits = 0;
     int grandTotalGP = 0;
